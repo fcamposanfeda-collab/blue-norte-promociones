@@ -16,7 +16,7 @@ export const projects: Project[] = [
     typologies: ["piso"],
     bedrooms: [1, 2],
     surfaceLabel: "37,28–64,90 m² útiles en viviendas",
-    priceFromLabel: "283.550 € P.V.P.",
+    priceFromLabel: "255.000 € sin IVA",
     status: "en-comercializacion",
     deliveryLabel: "2028",
     featured: true,
@@ -24,11 +24,11 @@ export const projects: Project[] = [
       "Edificio Pozuelo, en Calle Sevilla 21, barrio de La Trinidad, en Málaga. Ocho viviendas y un local en bruto. Entrega prevista en 2028. Superficies y precios de las viviendas, según las fichas comerciales.",
     description: [
       "Edificio Pozuelo está en Calle Sevilla 21, en el barrio de La Trinidad, distrito Centro de Málaga. El programa tiene ocho viviendas y un local en bruto en planta baja. La entrega prevista es 2028.",
-      "En las viviendas, la superficie útil, la parte de zonas comunes y la superficie construida son las de la ficha comercial de cada una. El precio es el P.V.P. de esa ficha. El local no tiene ficha comercial: sus metros siguen siendo los del proyecto visado.",
+      "En las viviendas, la superficie útil, la parte de zonas comunes y la superficie construida son las de la ficha comercial de cada una. El precio es sin IVA. El local no tiene ficha comercial: sus metros siguen siendo los del proyecto visado.",
       "La quinta planta es la última del edificio y no es un ático. Hay dos plantas, la tercera y la cuarta, con una sola vivienda. Según la fase de obra se puede reservar y personalizar acabados. La memoria de calidades se puede descargar en esta ficha.",
     ],
     unitsNote:
-      "Superficies y precios de las viviendas según su ficha comercial. «Zonas comunes» es la parte proporcional que figura en la ficha, y «construida» es el total que figura en ella. El precio es el P.V.P. El local no tiene ficha: 26,57 m² útiles y 31,10 m² construidos, según el proyecto visado.",
+      "Superficies de las viviendas según su ficha comercial. «Zonas comunes» es la parte proporcional que figura en la ficha, y «construida» es el total que figura en ella. Los precios son sin IVA. El local no tiene ficha: 26,57 m² útiles y 31,10 m² construidos, según el proyecto visado.",
     units: [
       {
         floor: "Baja",
@@ -41,7 +41,7 @@ export const projects: Project[] = [
         privateBuiltM2: "17,25",
         builtWithCommonM2: "65,88",
         outdoor: "—",
-        price: "316.848 €",
+        price: "285.000 €",
       },
       {
         floor: "Baja",
@@ -66,7 +66,7 @@ export const projects: Project[] = [
         privateBuiltM2: "13,22",
         builtWithCommonM2: "50,50",
         outdoor: "—",
-        price: "283.550 €",
+        price: "255.000 €",
       },
       {
         floor: "1ª",
@@ -79,7 +79,7 @@ export const projects: Project[] = [
         privateBuiltM2: "15,41",
         builtWithCommonM2: "60,69",
         outdoor: "15,41",
-        price: "435.480 €",
+        price: "392.000 €",
       },
       {
         floor: "2ª",
@@ -92,7 +92,7 @@ export const projects: Project[] = [
         privateBuiltM2: "13,22",
         builtWithCommonM2: "50,50",
         outdoor: "—",
-        price: "290.358 €",
+        price: "255.000 €",
       },
       {
         floor: "2ª",
@@ -105,7 +105,7 @@ export const projects: Project[] = [
         privateBuiltM2: "15,89",
         builtWithCommonM2: "60,69",
         outdoor: "—",
-        price: "351.144 €",
+        price: "316.000 €",
       },
       {
         floor: "3ª",
@@ -118,7 +118,7 @@ export const projects: Project[] = [
         privateBuiltM2: "23,02",
         builtWithCommonM2: "87,92",
         outdoor: "14,88",
-        price: "560.260 €",
+        price: "498.000 €",
       },
       {
         floor: "4ª",
@@ -131,7 +131,7 @@ export const projects: Project[] = [
         privateBuiltM2: "21,36",
         builtWithCommonM2: "81,58",
         outdoor: "5",
-        price: "504.845 €",
+        price: "455.000 €",
       },
       {
         floor: "5ª",
@@ -144,7 +144,7 @@ export const projects: Project[] = [
         privateBuiltM2: "21,36",
         builtWithCommonM2: "81,58",
         outdoor: "5",
-        price: "512.736 €",
+        price: "461.000 €",
       },
     ],
     qualityDocument: {
@@ -335,6 +335,6 @@ export const projects: Project[] = [
     lng: -4.42957,
     seoTitle: "Edificio Pozuelo, obra nueva en Málaga | Blue Norte",
     seoDescription:
-      "Edificio Pozuelo, en Calle Sevilla 21, La Trinidad (Málaga): ocho viviendas y un local. Entrega prevista en 2028. Desde 283.550 € P.V.P.",
+      "Edificio Pozuelo, en Calle Sevilla 21, La Trinidad (Málaga): ocho viviendas y un local. Entrega prevista en 2028. Desde 255.000 € sin IVA.",
   },
 ];

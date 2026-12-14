@@ -76,7 +76,7 @@ export const malaga: CityPage = {
     {
       question: "¿Hay ya un precio de salida en Málaga?",
       answer:
-        "En Edificio Pozuelo, Calle Sevilla 21, los precios publicados son el P.V.P. de las fichas comerciales. En el resto de la ciudad no hay todavía otra promoción con precio.",
+        "En Edificio Pozuelo, Calle Sevilla 21, los precios publicados son sin IVA. En el resto de la ciudad no hay todavía otra promoción con precio.",
     },
     {
       question: "¿Puedo visitar una promoción en Málaga?",
