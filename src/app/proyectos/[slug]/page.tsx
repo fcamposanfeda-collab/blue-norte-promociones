@@ -203,7 +203,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
                     <td className="px-3 py-3 tabular-nums">{unit.builtWithCommonM2}</td>
                     <td className="px-3 py-3 tabular-nums">{unit.outdoor}</td>
                     {project.units?.some((item) => item.price) ? (
-                      <td className="px-3 py-3 tabular-nums">{unit.price ?? "—"}</td>
+                      <td className="px-3 py-3 whitespace-nowrap tabular-nums">{unit.price ?? "—"}</td>
                     ) : null}
                   </tr>
                 ))}
