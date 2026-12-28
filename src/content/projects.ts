@@ -200,7 +200,7 @@ export const projects: Project[] = [
       {
         label: "Trasteros",
         detail:
-          "Seis trasteros en planta baja. La superficie total de cada uno, con su parte de zona común, va de 3,03 m² a 5,21 m². Según las fichas comerciales, llevan trastero la planta baja, la 1ª A, la 2ª A, la 2ª B, la 4ª A y la 5ª A. La 1ª B y la 3ª A, no.",
+          "Seis trasteros en planta baja. La superficie total de cada uno, con su parte de zona común, va de 3,03 m² a 5,21 m². Llevan trastero la 1ª A, la 2ª A, la 2ª B, la 3ª A, la 4ª A y la 5ª A. La planta baja y la 1ª B, no.",
       },
       {
         label: "Seguridad",
