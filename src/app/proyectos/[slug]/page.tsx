@@ -140,15 +140,15 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
 
       {project.gallery?.length ? (
         <Section title="Imágenes">
-          <div className="mt-6 grid gap-4 md:grid-cols-2">
+          <div className="mt-6 grid grid-cols-2 gap-x-4 gap-y-6 lg:grid-cols-3">
             {project.gallery.map((item) => (
-              <figure key={item.src}>
+              <figure key={item.src} className={item.wide ? "col-span-full" : undefined}>
                 <MediaFrame
                   src={item.src}
                   alt={item.alt}
-                  sizes="(min-width: 768px) 50vw, 100vw"
-                  className="aspect-[4/3]"
-                  fit={item.caption ? "cover" : "contain"}
+                  sizes={item.wide ? "100vw" : "(min-width: 1024px) 33vw, 50vw"}
+                  className={item.wide ? "aspect-[4/3]" : "aspect-[4/5]"}
+                  fit={item.wide || item.caption ? "cover" : "contain"}
                 />
                 {item.caption ? <figcaption className="mt-2 text-sm text-muted">{item.caption}</figcaption> : null}
               </figure>

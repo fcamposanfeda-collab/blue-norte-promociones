@@ -77,7 +77,7 @@ export type Project = {
   };
   image: string;
   imageAlt: string;
-  gallery?: { src: string; alt: string; caption?: string }[];
+  gallery?: { src: string; alt: string; caption?: string; wide?: boolean }[];
   photoPending?: boolean;
   lat: number;
   lng: number;
