@@ -309,6 +309,7 @@ export const projects: Project[] = [
       {
         src: "/images/projects/calle-sevilla-21/fachada-edificio-pozuelo.jpg",
         alt: "Infografía de la fachada de Calle Sevilla 21, un edificio en esquina de La Trinidad, en Málaga.",
+        wide: true,
       },
       {
         src: "/images/projects/calle-sevilla-21/salon-cocina.jpg",
