@@ -1,26 +1,25 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useSearchParams } from "next/navigation";
+import { Suspense } from "react";
 import { ProjectCard } from "@/components/projects/ProjectCard";
 import { ProjectFilters } from "@/components/projects/ProjectFilters";
 import { filterProjects, hasProjectFilters, parseProjectQuery } from "@/lib/projects";
 
-function useLocationSearch() {
-  const [search, setSearch] = useState("");
-
-  useEffect(() => {
-    const read = () => setSearch(window.location.search);
-    read();
-    window.addEventListener("popstate", read);
-    return () => window.removeEventListener("popstate", read);
-  }, []);
-
-  return search;
+export function ProjectBrowser() {
+  return (
+    <Suspense fallback={<ProjectBrowserContent search="" />}>
+      <ProjectBrowserWithSearch />
+    </Suspense>
+  );
 }
 
-export function ProjectBrowser() {
-  const search = useLocationSearch();
+function ProjectBrowserWithSearch() {
+  return <ProjectBrowserContent search={useSearchParams().toString()} />;
+}
+
+function ProjectBrowserContent({ search }: { search: string }) {
   const params = new URLSearchParams(search);
   const query = parseProjectQuery({
     provincia: params.get("provincia") ?? undefined,

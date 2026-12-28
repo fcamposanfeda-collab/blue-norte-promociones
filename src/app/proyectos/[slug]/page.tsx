@@ -140,20 +140,23 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
 
       {project.gallery?.length ? (
         <Section title="Imágenes">
-          <div className="mt-6 grid gap-4 md:grid-cols-2">
+          <div className="mt-6 grid grid-cols-2 gap-x-4 gap-y-6 lg:grid-cols-3">
             {project.gallery.map((item) => (
-              <MediaFrame
-                key={item.src}
-                src={item.src}
-                alt={item.alt}
-                sizes="(min-width: 768px) 50vw, 100vw"
-                className="aspect-[4/3]"
-                fit="contain"
-              />
+              <figure key={item.src} className={item.wide ? "col-span-full" : undefined}>
+                <MediaFrame
+                  src={item.src}
+                  alt={item.alt}
+                  sizes={item.wide ? "100vw" : "(min-width: 1024px) 33vw, 50vw"}
+                  className={item.wide ? "aspect-[4/3]" : "aspect-[4/5]"}
+                  fit={item.wide || item.caption ? "cover" : "contain"}
+                />
+                {item.caption ? <figcaption className="mt-2 text-sm text-muted">{item.caption}</figcaption> : null}
+              </figure>
             ))}
           </div>
           <p className="mt-4 max-w-3xl text-sm text-muted">
-            Infografías y plano de la comercialización. Son orientativos y no tienen carácter contractual.
+            Infografía de la fachada, plano de la cubierta e imágenes de los interiores y la piscina generadas con IA como ejemplo. Son orientativos, no
+            corresponden a una vivienda concreta y no tienen carácter contractual.
           </p>
         </Section>
       ) : null}
@@ -175,9 +178,9 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
                     "Tipo",
                     "Dormitorios",
                     "Baños",
-                    "Útil (m²)",
+                    "Vivienda construida (m²)",
                     "Zonas comunes (m²)",
-                    "Construida (m²)",
+                    "Total construida (m²)",
                     "Terraza o patio (m²)",
                     ...(project.units.some((unit) => unit.price) ? ["Precio"] : []),
                   ].map((heading) => (
@@ -198,9 +201,9 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
                     <td className="px-3 py-3">{unit.type}</td>
                     <td className="px-3 py-3 tabular-nums">{unit.bedrooms}</td>
                     <td className="px-3 py-3 tabular-nums">{unit.bathrooms}</td>
-                    <td className="px-3 py-3 tabular-nums">{unit.usefulM2}</td>
-                    <td className="px-3 py-3 tabular-nums">{unit.privateBuiltM2}</td>
-                    <td className="px-3 py-3 tabular-nums">{unit.builtWithCommonM2}</td>
+                    <td className="px-3 py-3 tabular-nums">{unit.homeBuiltM2}</td>
+                    <td className="px-3 py-3 tabular-nums">{unit.commonM2}</td>
+                    <td className="px-3 py-3 tabular-nums">{unit.totalBuiltM2}</td>
                     <td className="px-3 py-3 tabular-nums">{unit.outdoor}</td>
                     {project.units?.some((item) => item.price) ? (
                       <td className="px-3 py-3 whitespace-nowrap tabular-nums">{unit.price ?? "—"}</td>
@@ -252,7 +255,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
       <Section title="Planos" tone="white">
         <p className="mt-4 max-w-3xl text-muted">
           Plano de venta de cada vivienda y de los trasteros. Son orientativos y no tienen carácter
-          contractual. Las superficies de la tabla son las de las fichas comerciales. Los precios son sin IVA.
+          contractual. Las superficies de la tabla son las de estos planos. Los precios son sin IVA.
         </p>
         <ul className="mt-6 grid gap-3 md:grid-cols-2">
           {project.plans.map((plan) => (

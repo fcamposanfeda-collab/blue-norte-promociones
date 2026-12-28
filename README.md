@@ -1,6 +1,6 @@
 # Blue Norte Promociones
 
-Web corporativa de Blue Norte, promotora de obra nueva en Málaga, Santander y Madrid. Next.js (App Router), TypeScript y Tailwind CSS.
+Web corporativa de Blue Norte, promotora de obra nueva en Málaga, Santander, Madrid y Ciudad Real. Next.js (App Router), TypeScript y Tailwind CSS.
 
 Los textos comerciales que aún no existen están marcados como `[COMPLETAR: …]`. La lista viva está en [docs/PENDIENTES.md](docs/PENDIENTES.md).
 

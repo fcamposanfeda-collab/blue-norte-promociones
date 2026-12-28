@@ -56,14 +56,14 @@ export function CookieBanner() {
   const visible = useSyncExternalStore(subscribe, bannerSnapshot, () => "closed") === "open";
   const [customize, setCustomize] = useState(false);
   const [analytics, setAnalytics] = useState(false);
-  const raised = /^\/proyectos\/[^/]+$/.test(pathname);
+  const raised = /^\/proyectos\/[^/]+\/?$/.test(pathname);
 
   if (!visible) return null;
 
   return (
     <div
       className={`fixed left-4 z-50 w-[min(100%-2rem,26rem)] border border-line bg-ivory p-5 text-ink shadow-xl ${
-        raised ? "bottom-28" : "bottom-5"
+        raised ? "bottom-32" : "bottom-5"
       }`}
       role="dialog"
       aria-labelledby="cookie-title"

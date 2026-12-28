@@ -31,9 +31,9 @@ export type DwellingUnit = {
   type: string;
   bedrooms: string;
   bathrooms: string;
-  usefulM2: string;
-  privateBuiltM2: string;
-  builtWithCommonM2: string;
+  homeBuiltM2: string;
+  commonM2: string;
+  totalBuiltM2: string;
   outdoor: string;
   price?: string;
 };
@@ -77,7 +77,7 @@ export type Project = {
   };
   image: string;
   imageAlt: string;
-  gallery?: { src: string; alt: string }[];
+  gallery?: { src: string; alt: string; caption?: string; wide?: boolean }[];
   photoPending?: boolean;
   lat: number;
   lng: number;
