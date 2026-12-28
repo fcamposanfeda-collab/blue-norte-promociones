@@ -41,7 +41,7 @@ export function Header() {
       }`}
     >
       <div className="mx-auto flex h-[var(--header)] max-w-6xl items-center justify-between gap-4 px-5 md:px-8">
-        <Link href="/" className="leading-none" aria-label="Blue Norte Promociones, inicio">
+        <Link href="/" className="leading-none" aria-label="Blue Norte Promociones, inicio" onClick={() => setOpenPath(null)}>
           <img src="/brand/logo-header.svg" alt="" className="h-20 w-auto" />
         </Link>
         <nav className="hidden items-center gap-6 lg:flex" aria-label="Principal">
@@ -85,7 +85,12 @@ export function Header() {
         >
           <nav className="flex flex-col gap-6" aria-label="Móvil">
             {nav.map((item) => (
-              <Link key={item.href} href={item.href} className="font-serif text-5xl">
+              <Link
+                key={item.href}
+                href={item.href}
+                onClick={() => setOpenPath(null)}
+                className="font-serif text-5xl"
+              >
                 {item.label}
               </Link>
             ))}

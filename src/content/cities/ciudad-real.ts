@@ -28,7 +28,7 @@ export const ciudadReal: CityPage = {
       id: "como-pedir",
       heading: "Cómo pedir información",
       paragraphs: [
-        "Si buscas vivienda nueva en Ciudad Real, el formulario de esta página sirve para decir la zona y los dormitorios. Respondemos con lo que haya encajado o, si aún no hay nada a la venta, con la noticia de cuándo lo habrá.",
+        "Si buscas vivienda nueva en Ciudad Real, el formulario de esta página sirve para decir la zona y los dormitorios. Respondemos con lo que encaje o, si aún no hay nada a la venta, con la noticia de cuándo lo habrá.",
         "Puedes comparar el criterio con [obra nueva en Málaga](/ubicacion/malaga), [viviendas en Santander](/ubicacion/santander) y [promoción en Madrid](/ubicacion/madrid). La oficina de Ciudad Real —dirección, teléfono y horario— está pendiente de publicarse.",
       ],
     },

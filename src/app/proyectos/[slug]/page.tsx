@@ -175,9 +175,9 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
                     "Tipo",
                     "Dormitorios",
                     "Baños",
-                    "Útil (m²)",
+                    "Vivienda construida (m²)",
                     "Zonas comunes (m²)",
-                    "Construida (m²)",
+                    "Total construida (m²)",
                     "Terraza o patio (m²)",
                     ...(project.units.some((unit) => unit.price) ? ["Precio"] : []),
                   ].map((heading) => (
@@ -198,9 +198,9 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
                     <td className="px-3 py-3">{unit.type}</td>
                     <td className="px-3 py-3 tabular-nums">{unit.bedrooms}</td>
                     <td className="px-3 py-3 tabular-nums">{unit.bathrooms}</td>
-                    <td className="px-3 py-3 tabular-nums">{unit.usefulM2}</td>
-                    <td className="px-3 py-3 tabular-nums">{unit.privateBuiltM2}</td>
-                    <td className="px-3 py-3 tabular-nums">{unit.builtWithCommonM2}</td>
+                    <td className="px-3 py-3 tabular-nums">{unit.homeBuiltM2}</td>
+                    <td className="px-3 py-3 tabular-nums">{unit.commonM2}</td>
+                    <td className="px-3 py-3 tabular-nums">{unit.totalBuiltM2}</td>
                     <td className="px-3 py-3 tabular-nums">{unit.outdoor}</td>
                     {project.units?.some((item) => item.price) ? (
                       <td className="px-3 py-3 whitespace-nowrap tabular-nums">{unit.price ?? "—"}</td>
@@ -252,7 +252,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
       <Section title="Planos" tone="white">
         <p className="mt-4 max-w-3xl text-muted">
           Plano de venta de cada vivienda y de los trasteros. Son orientativos y no tienen carácter
-          contractual. Las superficies de la tabla son las de las fichas comerciales. Los precios son sin IVA.
+          contractual. Las superficies de la tabla son las de estos planos. Los precios son sin IVA.
         </p>
         <ul className="mt-6 grid gap-3 md:grid-cols-2">
           {project.plans.map((plan) => (

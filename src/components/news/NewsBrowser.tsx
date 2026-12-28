@@ -1,25 +1,25 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useSearchParams } from "next/navigation";
+import { Suspense } from "react";
 import { MediaFrame } from "@/components/ui/MediaFrame";
 import { getPostCategories, paginatePosts } from "@/lib/posts";
 
-function useLocationSearch() {
-  const [search, setSearch] = useState("");
-
-  useEffect(() => {
-    const read = () => setSearch(window.location.search);
-    read();
-    window.addEventListener("popstate", read);
-    return () => window.removeEventListener("popstate", read);
-  }, []);
-
-  return search;
+export function NewsBrowser() {
+  return (
+    <Suspense fallback={<NewsBrowserContent search="" />}>
+      <NewsBrowserWithSearch />
+    </Suspense>
+  );
 }
 
-export function NewsBrowser() {
-  const params = new URLSearchParams(useLocationSearch());
+function NewsBrowserWithSearch() {
+  return <NewsBrowserContent search={useSearchParams().toString()} />;
+}
+
+function NewsBrowserContent({ search }: { search: string }) {
+  const params = new URLSearchParams(search);
   const category = params.get("categoria") ?? undefined;
   const page = Number(params.get("pagina") ?? "1");
   const result = paginatePosts(category, Number.isFinite(page) ? page : 1);

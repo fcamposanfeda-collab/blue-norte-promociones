@@ -244,7 +244,7 @@ export default function HomePage() {
             <h2 className="text-4xl md:text-5xl">Cuéntanos qué casa buscas</h2>
             <p className="mt-4 max-w-md text-muted">
               Ciudad, dormitorios y si es para vivir o para invertir. Te respondemos con lo que
-              haya encaje, sin listas genéricas.
+              encaje, sin listas genéricas.
             </p>
           </div>
           <ContactForm compact />

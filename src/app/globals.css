@@ -90,6 +90,11 @@ h4 {
   overflow: hidden;
 }
 
+/* La barra fija de la ficha no debe tapar el final del pie. */
+body:has([data-sticky-cta]) > footer {
+  padding-bottom: 8rem;
+}
+
 [id] {
   scroll-margin-top: 6.5rem;
 }

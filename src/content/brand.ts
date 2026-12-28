@@ -5,7 +5,7 @@ export const brand = {
   summary:
     "Blue Norte Promociones es una promotora de vivienda nueva. Desarrolla promociones en Málaga, Santander, Madrid y Ciudad Real para quien busca primera residencia, segunda residencia o una inversión en obra nueva.",
   disclaimer:
-    "Las imágenes, infografías y planos son orientativos y no tienen carácter contractual. Las superficies, precios y fechas se publicarán cuando estén confirmados.",
+    "Las imágenes, infografías y planos son orientativos y no tienen carácter contractual.",
 };
 
 export const legalEntity = {
