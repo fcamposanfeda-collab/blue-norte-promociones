@@ -12,17 +12,13 @@ Nada de esta lista debe inventarse. Cuando exista el dato, se sustituye el marca
 
 ## Inventario
 
-Calle Sevilla 21 (La Trinidad, Málaga) está en comercialización, con entrega prevista en 2028. Las superficies de las viviendas son las construidas de los planos de venta. Los precios publicados son sin IVA, desde 255.000 €. El local no tiene plano de venta: sus metros siguen siendo los del visado. La ficha muestra las tres imágenes de la comercialización: fachada, piscina y plano de cubierta. La memoria de calidades ya está publicada en la ficha, en PDF. También están enlazados los planos de venta de cada vivienda y de los trasteros. Las fichas comerciales no se publican: tienen precios anteriores y llaman útil a la superficie construida. El certificado del proyecto, de 10 de octubre de 2023, ya está en la ficha: B de consumo (19,89 kWh/m²·año) y B de emisiones (3,49 kgCO₂/m²·año). El PDF no se publica porque incluye el teléfono y el email del arquitecto y el promotor anterior. Sigue pendiente un reportaje propio. El entorno ya nombra paradas EMT, colegios y el metro: los minutos a pie son orientativos.
+Calle Sevilla 21 (La Trinidad, Málaga) está en comercialización, con entrega prevista en 2027. Las superficies de las viviendas son las construidas de los planos de venta. Los precios publicados son sin IVA, desde 255.000 €. La ficha muestra la fachada, el plano de cubierta y, generados con IA como ejemplo, siete interiores y la piscina. La memoria de calidades ya está publicada en la ficha, en PDF. También están enlazados los planos de venta de cada vivienda y de los trasteros. Las fichas comerciales no se publican: tienen precios anteriores y llaman útil a la superficie construida. El certificado del proyecto, de 10 de octubre de 2023, ya está en la ficha: B de consumo (19,89 kWh/m²·año) y B de emisiones (3,49 kgCO₂/m²·año). El PDF no se publica porque incluye el teléfono y el email del arquitecto y el promotor anterior. Sigue pendiente un reportaje propio. El entorno ya nombra paradas EMT, colegios y el metro: los minutos a pie son orientativos.
 
 La tabla de viviendas usa los planos de venta del arquitecto, no las fichas comerciales ni el anuncio de Redpiso.
 
 Por confirmar en Edificio Pozuelo:
 
-- Entrega: la web dice 2028 e Idealista, septiembre de 2027.
-- Local en bruto: está en el proyecto visado, pero no en los planos de venta, que hablan de ocho viviendas y seis trasteros.
-- Terraza de la 5ª A: la ficha comercial dice 5 m²; el plano de venta y el visado solo muestran un tendedero.
 - Superficies útiles: el visado da 31,39 m² (1ª A y 2ª A), 38,41 m² (1ª B y 2ª B), 54,35 m² (3ª A) y 50,46 m² (4ª A y 5ª A). La planta baja cambió después del visado. Falta decidir si se publican.
-- Imagen de la fachada sin la marca de agua de Redpiso.
 
 Las fichas de ejemplo se han retirado del sitio. En Santander, Madrid y Ciudad Real no hay todavía una promoción publicada.
 

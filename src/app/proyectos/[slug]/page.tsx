@@ -142,18 +142,21 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
         <Section title="Imágenes">
           <div className="mt-6 grid gap-4 md:grid-cols-2">
             {project.gallery.map((item) => (
-              <MediaFrame
-                key={item.src}
-                src={item.src}
-                alt={item.alt}
-                sizes="(min-width: 768px) 50vw, 100vw"
-                className="aspect-[4/3]"
-                fit="contain"
-              />
+              <figure key={item.src}>
+                <MediaFrame
+                  src={item.src}
+                  alt={item.alt}
+                  sizes="(min-width: 768px) 50vw, 100vw"
+                  className="aspect-[4/3]"
+                  fit={item.caption ? "cover" : "contain"}
+                />
+                {item.caption ? <figcaption className="mt-2 text-sm text-muted">{item.caption}</figcaption> : null}
+              </figure>
             ))}
           </div>
           <p className="mt-4 max-w-3xl text-sm text-muted">
-            Infografías y plano de la comercialización. Son orientativos y no tienen carácter contractual.
+            Infografía de la fachada, plano de la cubierta e imágenes de los interiores y la piscina generadas con IA como ejemplo. Son orientativos, no
+            corresponden a una vivienda concreta y no tienen carácter contractual.
           </p>
         </Section>
       ) : null}
