@@ -52,7 +52,7 @@ export const calificacionEnergetica: Post = {
       items: [
         "Si la terraza es usable o si el sol de la tarde la hace inhabitable.",
         "El ruido de la calle o del patio.",
-        "La calidad percibida de un grifo o de una puerta, salvo en la medida en que la carpintería aisla.",
+        "La calidad percibida de un grifo o de una puerta, salvo en la medida en que la carpintería aísla.",
         "Tu factura real, que depende de cómo ventiles, de la temperatura a la que pongas el equipo y del precio de la energía.",
       ],
     },
@@ -63,7 +63,7 @@ export const calificacionEnergetica: Post = {
     },
     {
       type: "p",
-      text: "No hay un único truco. Ayuda una envolvente continua, huecos con prestacion suficiente y bien sombreados, y un sistema de climatización eficiente dimensionado para esa demanda, no para una casa imaginaria. La aerotermia aparece a menudo en obra nueva porque puede cubrir calor, frío y agua caliente con un solo equipo, siempre que la vivienda no pierda por otro lado lo que el equipo aporta.",
+      text: "No hay un único truco. Ayuda una envolvente continua, huecos con prestación suficiente y bien sombreados, y un sistema de climatización eficiente dimensionado para esa demanda, no para una casa imaginaria. La aerotermia aparece a menudo en obra nueva porque puede cubrir calor, frío y agua caliente con un solo equipo, siempre que la vivienda no pierda por otro lado lo que el equipo aporta.",
     },
     {
       type: "p",

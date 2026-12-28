@@ -18,7 +18,8 @@ function resolveSiteUrl() {
 export const siteUrl = resolveSiteUrl();
 
 export function absoluteUrl(path: string) {
-  return `${siteUrl}${path}`;
+  const isFile = /\.[a-z0-9]+$/i.test(path);
+  return `${siteUrl}${isFile || path.endsWith("/") ? path : `${path}/`}`;
 }
 
 export function buildMetadata(input: {

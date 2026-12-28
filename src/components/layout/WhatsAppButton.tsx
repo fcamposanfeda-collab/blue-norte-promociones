@@ -8,7 +8,7 @@ export function WhatsAppButton() {
   const pathname = usePathname();
   const raw = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || legalEntity.phone;
   const number = raw.replace(/\D/g, "");
-  const raised = /^\/proyectos\/[^/]+$/.test(pathname);
+  const raised = /^\/proyectos\/[^/]+\/?$/.test(pathname);
   const href = number ? `https://wa.me/${number}` : "/#solicitud";
   const label = number
     ? "Escribir por WhatsApp"
@@ -19,7 +19,7 @@ export function WhatsAppButton() {
       href={href}
       aria-label={label}
       className={`fixed right-4 z-30 inline-flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg ${
-        raised ? "bottom-28" : "bottom-5"
+        raised ? "bottom-32" : "bottom-5"
       }`}
       {...(number ? { target: "_blank", rel: "noopener noreferrer" } : {})}
     >
