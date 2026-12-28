@@ -18,17 +18,17 @@ export const projects: Project[] = [
     surfaceLabel: "50,50–87,92 m² construidos, con zonas comunes",
     priceFromLabel: "255.000 € sin IVA",
     status: "en-comercializacion",
-    deliveryLabel: "2028",
+    deliveryLabel: "2027",
     featured: true,
     excerpt:
-      "Edificio Pozuelo, en Calle Sevilla 21, barrio de La Trinidad, en Málaga. Ocho viviendas y un local en bruto. Entrega prevista en 2028. Superficies de las viviendas, según los planos de venta.",
+      "Edificio Pozuelo, en Calle Sevilla 21, barrio de La Trinidad, en Málaga. Ocho viviendas y seis trasteros. Entrega prevista en 2027. Superficies de las viviendas, según los planos de venta.",
     description: [
-      "Edificio Pozuelo está en Calle Sevilla 21, en el barrio de La Trinidad, distrito Centro de Málaga. El programa tiene ocho viviendas y un local en bruto en planta baja. La entrega prevista es 2028.",
-      "En las viviendas, la superficie construida, la parte de zonas comunes y el total son los del plano de venta de cada una. El precio es sin IVA. El local no tiene plano de venta: sus metros son los del proyecto visado.",
+      "Edificio Pozuelo está en Calle Sevilla 21, en el barrio de La Trinidad, distrito Centro de Málaga. El programa tiene ocho viviendas y seis trasteros en planta baja. La entrega prevista es 2027.",
+      "En las viviendas, la superficie construida, la parte de zonas comunes y el total son los del plano de venta de cada una. El precio es sin IVA.",
       "La quinta planta es la última del edificio y no es un ático. La tercera, la cuarta y la quinta planta tienen una sola vivienda cada una. Según la fase de obra se puede reservar y personalizar acabados. La memoria de calidades se puede descargar en esta ficha.",
     ],
     unitsNote:
-      "Superficies construidas según el plano de venta de cada vivienda. «Zonas comunes» es la parte proporcional que figura en el plano, y «total construida» es la suma de las dos. Los precios son sin IVA. El local no tiene plano de venta: 26,57 m² útiles y 31,10 m² construidos, según el proyecto visado.",
+      "Superficies construidas según el plano de venta de cada vivienda. «Zonas comunes» es la parte proporcional que figura en el plano, y «total construida» es la suma de las dos. Los precios son sin IVA.",
     units: [
       {
         floor: "Baja",
@@ -42,18 +42,6 @@ export const projects: Project[] = [
         totalBuiltM2: "65,88",
         outdoor: "—",
         price: "285.000 €",
-      },
-      {
-        floor: "Baja",
-        door: "Local",
-        situation: "Bajo",
-        type: "Local en bruto",
-        bedrooms: "—",
-        bathrooms: "—",
-        homeBuiltM2: "31,10",
-        commonM2: "—",
-        totalBuiltM2: "—",
-        outdoor: "—",
       },
       {
         floor: "1ª",
@@ -314,17 +302,53 @@ export const projects: Project[] = [
         "La Alameda Principal y el centro histórico se alcanzan en autobús con la línea 7 y la circular C1.",
       ],
     },
-    image: "/images/projects/calle-sevilla-21/fachada.jpg",
+    image: "/images/projects/calle-sevilla-21/fachada-edificio-pozuelo.jpg",
     imageAlt:
       "Infografía de la fachada de Calle Sevilla 21, un edificio en esquina de La Trinidad, en Málaga.",
     gallery: [
       {
-        src: "/images/projects/calle-sevilla-21/fachada.jpg",
+        src: "/images/projects/calle-sevilla-21/fachada-edificio-pozuelo.jpg",
         alt: "Infografía de la fachada de Calle Sevilla 21, un edificio en esquina de La Trinidad, en Málaga.",
       },
       {
-        src: "/images/projects/calle-sevilla-21/piscina.jpg",
-        alt: "Infografía de referencia de la piscina en la cubierta, de día y de noche.",
+        src: "/images/projects/calle-sevilla-21/salon-cocina.jpg",
+        alt: "Ejemplo de salón con cocina abierta e isla, sofá claro y ventanales. Imagen orientativa generada con IA.",
+        caption: "Salón con cocina abierta",
+      },
+      {
+        src: "/images/projects/calle-sevilla-21/salon-comedor.jpg",
+        alt: "Ejemplo de salón comedor con sofá, mesa redonda y ventanal. Imagen orientativa generada con IA.",
+        caption: "Salón comedor",
+      },
+      {
+        src: "/images/projects/calle-sevilla-21/cocina.jpg",
+        alt: "Ejemplo de cocina en L con muebles blancos y de madera y puerta corredera antracita. Imagen orientativa generada con IA.",
+        caption: "Cocina",
+      },
+      {
+        src: "/images/projects/calle-sevilla-21/dormitorio-1.jpg",
+        alt: "Ejemplo de dormitorio con cabecero tapizado y ventana antracita. Imagen orientativa generada con IA.",
+        caption: "Dormitorio",
+      },
+      {
+        src: "/images/projects/calle-sevilla-21/dormitorio-2.jpg",
+        alt: "Ejemplo de dormitorio con armario empotrado blanco y luz indirecta. Imagen orientativa generada con IA.",
+        caption: "Dormitorio con armario",
+      },
+      {
+        src: "/images/projects/calle-sevilla-21/bano-1.jpg",
+        alt: "Ejemplo de baño con ducha de mampara fija y mueble blanco. Imagen orientativa generada con IA.",
+        caption: "Baño",
+      },
+      {
+        src: "/images/projects/calle-sevilla-21/bano-2.jpg",
+        alt: "Ejemplo de baño con ducha separada por un murete, ventana y mueble de madera. Imagen orientativa generada con IA.",
+        caption: "Baño con ventana",
+      },
+      {
+        src: "/images/projects/calle-sevilla-21/piscina-cubierta.jpg",
+        alt: "Piscina comunitaria en la cubierta, con tarima y hamacas. Imagen orientativa generada con IA.",
+        caption: "Piscina en la cubierta",
       },
       {
         src: "/images/projects/calle-sevilla-21/plano-cubierta.jpg",
@@ -335,6 +359,6 @@ export const projects: Project[] = [
     lng: -4.42957,
     seoTitle: "Edificio Pozuelo, obra nueva en Málaga | Blue Norte",
     seoDescription:
-      "Edificio Pozuelo, en Calle Sevilla 21, La Trinidad (Málaga): ocho viviendas y un local. Entrega prevista en 2028. Desde 255.000 € sin IVA.",
+      "Edificio Pozuelo, en Calle Sevilla 21, La Trinidad (Málaga): ocho viviendas y seis trasteros. Entrega prevista en 2027. Desde 255.000 € sin IVA.",
   },
 ];
